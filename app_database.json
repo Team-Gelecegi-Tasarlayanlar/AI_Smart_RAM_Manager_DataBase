@@ -1,0 +1,1650 @@
+{
+  "schema_version": 1,
+  "apps": [
+    {
+      "id": "ac_riot_vanguard",
+      "process_names": [
+        "vgc.exe",
+        "vgtray.exe"
+      ],
+      "display_name": "Riot Vanguard",
+      "company": "Riot Games",
+      "app_type": "anti_cheat",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Kernel-level anti-cheat required by Valorant and League of Legends; closing triggers system reboot requirement or match disconnect.",
+      "reason_tr": "Valorant ve League of Legends için zorunlu çekirdek seviyesi anti-cheat; kapatılırsa yeniden başlatma gerekir."
+    },
+    {
+      "id": "ac_easy_anti_cheat",
+      "process_names": [
+        "easyanticheat.exe",
+        "easyanticheat_eos.exe",
+        "easyanticheatservice.exe"
+      ],
+      "display_name": "Easy Anti-Cheat",
+      "company": "Epic Games",
+      "app_type": "anti_cheat",
+      "classification": "untouchable",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Active game anti-cheat service; terminating disconnects online matches or triggers bans/errors.",
+      "reason_tr": "Çevrimiçi oyunların kullandığı anti-cheat servisi; kapatılırsa maçtan atılma veya hata oluşur."
+    },
+    {
+      "id": "ac_battleye",
+      "process_names": [
+        "beservice.exe",
+        "beservice_x64.exe",
+        "beclient.exe",
+        "beclient_x64.exe"
+      ],
+      "display_name": "BattlEye Anti-Cheat",
+      "company": "BattlEye Innovations",
+      "app_type": "anti_cheat",
+      "classification": "untouchable",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Anti-cheat daemon protecting PUBG, Rainbow Six Siege, Tarkov, and more.",
+      "reason_tr": "PUBG, Rainbow Six Siege ve Tarkov gibi oyunları koruyan anti-cheat servisi."
+    },
+    {
+      "id": "ac_faceit",
+      "process_names": [
+        "faceit anti-cheat.exe",
+        "faceitservice.exe",
+        "faceitclient.exe"
+      ],
+      "display_name": "FACEIT Anti-Cheat",
+      "company": "FACEIT Ltd.",
+      "app_type": "anti_cheat",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Competitive CS2 matchmaking anti-cheat; must never be terminated.",
+      "reason_tr": "Rekabetçi CS2 maçları için zorunlu FACEIT anti-cheat istemcisi; asla kapatılmamalı."
+    },
+    {
+      "id": "ac_ea_anticheat",
+      "process_names": [
+        "eaanticheat.service.exe",
+        "eaanticheat.gameservicelauncher.exe",
+        "eaanticheat.installer.exe"
+      ],
+      "display_name": "EA AntiCheat (Javelin)",
+      "company": "Electronic Arts",
+      "app_type": "anti_cheat",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "EA kernel-level anti-cheat required for EA Sports FC, Battlefield, and Apex.",
+      "reason_tr": "EA oyunları için zorunlu çekirdek seviyesi anti-cheat servisi."
+    },
+    {
+      "id": "ac_punkbuster",
+      "process_names": [
+        "pnkbstra.exe",
+        "pnkbstrb.exe"
+      ],
+      "display_name": "PunkBuster",
+      "company": "Even Balance",
+      "app_type": "anti_cheat",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Legacy anti-cheat service used by Battlefield and older multiplayer shooters.",
+      "reason_tr": "Çok oyunculu nişancı oyunlarında kullanılan PunkBuster anti-cheat servisi."
+    },
+    {
+      "id": "ac_gameguard",
+      "process_names": [
+        "gamemon.des",
+        "gamemon64.des"
+      ],
+      "display_name": "nProtect GameGuard",
+      "company": "INCA Internet",
+      "app_type": "anti_cheat",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Anti-cheat monitor required by Helldivers 2 and online Asian MMOs.",
+      "reason_tr": "Çevrimiçi oyunların koruma sistemi; kapatılması oyunu anında sonlandırır."
+    },
+    {
+      "id": "ac_denuvo",
+      "process_names": [
+        "denuvo-anti-cheat.exe"
+      ],
+      "display_name": "Denuvo Anti-Cheat",
+      "company": "Irdeto",
+      "app_type": "anti_cheat",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active anti-cheat service required while protected games run.",
+      "reason_tr": "Korunan oyunlar çalışırken aktif kalması gereken anti-cheat servisi."
+    },
+    {
+      "id": "game_valorant",
+      "process_names": [
+        "valorant-win64-shipping.exe",
+        "valorant.exe"
+      ],
+      "display_name": "VALORANT",
+      "company": "Riot Games",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active competitive FPS game; AI must never close a running match.",
+      "reason_tr": "Aktif rekabetçi FPS oyunu; AI çalışan bir maçı asla kapatmamalı."
+    },
+    {
+      "id": "game_cs2",
+      "process_names": [
+        "cs2.exe",
+        "cs2"
+      ],
+      "display_name": "Counter-Strike 2",
+      "company": "Valve Corporation",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Active competitive FPS game; never terminate automatically.",
+      "reason_tr": "Aktif rekabetçi FPS oyunu; otomatik olarak asla kapatılmamalı."
+    },
+    {
+      "id": "game_lol",
+      "process_names": [
+        "league of legends.exe",
+        "leagueclient.exe",
+        "leagueclientux.exe",
+        "leagueclientuxrender.exe"
+      ],
+      "display_name": "League of Legends",
+      "company": "Riot Games",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active competitive MOBA game and lobby client; closing causes penalties.",
+      "reason_tr": "Aktif rekabetçi MOBA oyunu ve istemcisi; kapatılması ceza aldırır."
+    },
+    {
+      "id": "game_fortnite",
+      "process_names": [
+        "fortniteclient-win64-shipping.exe",
+        "fortnitelauncher.exe"
+      ],
+      "display_name": "Fortnite",
+      "company": "Epic Games",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active online multiplayer game.",
+      "reason_tr": "Aktif çevrimiçi çok oyunculu oyun."
+    },
+    {
+      "id": "game_apex",
+      "process_names": [
+        "r5apex.exe",
+        "r5apex_dx12.exe"
+      ],
+      "display_name": "Apex Legends",
+      "company": "Respawn / EA",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Active competitive battle royale game.",
+      "reason_tr": "Aktif rekabetçi battle royale oyunu."
+    },
+    {
+      "id": "game_pubg",
+      "process_names": [
+        "tslgame.exe",
+        "tslgame_be.exe"
+      ],
+      "display_name": "PUBG: BATTLEGROUNDS",
+      "company": "Krafton",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active competitive battle royale game.",
+      "reason_tr": "Aktif rekabetçi battle royale oyunu."
+    },
+    {
+      "id": "game_dota2",
+      "process_names": [
+        "dota2.exe",
+        "dota2"
+      ],
+      "display_name": "Dota 2",
+      "company": "Valve Corporation",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Active competitive MOBA game.",
+      "reason_tr": "Aktif rekabetçi MOBA oyunu."
+    },
+    {
+      "id": "game_overwatch",
+      "process_names": [
+        "overwatch.exe"
+      ],
+      "display_name": "Overwatch 2",
+      "company": "Blizzard Entertainment",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active competitive team shooter.",
+      "reason_tr": "Aktif rekabetçi takım nişancı oyunu."
+    },
+    {
+      "id": "game_r6siege",
+      "process_names": [
+        "rainbowsix.exe",
+        "rainbowsix_vulkan.exe",
+        "rainbowsix_be.exe"
+      ],
+      "display_name": "Rainbow Six Siege",
+      "company": "Ubisoft",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active competitive tactical shooter.",
+      "reason_tr": "Aktif rekabetçi taktik nişancı oyunu."
+    },
+    {
+      "id": "game_rocket_league",
+      "process_names": [
+        "rocketleague.exe"
+      ],
+      "display_name": "Rocket League",
+      "company": "Psyonix / Epic",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active competitive online game.",
+      "reason_tr": "Aktif rekabetçi çevrimiçi oyun."
+    },
+    {
+      "id": "game_rust",
+      "process_names": [
+        "rustclient.exe"
+      ],
+      "display_name": "Rust",
+      "company": "Facepunch Studios",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active multiplayer survival game.",
+      "reason_tr": "Aktif çok oyunculu hayatta kalma oyunu."
+    },
+    {
+      "id": "game_tarkov",
+      "process_names": [
+        "escapefromtarkov.exe",
+        "escapefromtarkov_be.exe"
+      ],
+      "display_name": "Escape from Tarkov",
+      "company": "Battlestate Games",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active high-stakes multiplayer shooter; closing loses raid gear.",
+      "reason_tr": "Aktif çok oyunculu oyun; kapatılması oyun içi ekipman kaybına yol açar."
+    },
+    {
+      "id": "game_gta5",
+      "process_names": [
+        "gta5.exe",
+        "gta5_enhanced.exe",
+        "fivem.exe",
+        "fivem_gtaprocess.exe"
+      ],
+      "display_name": "GTA V / FiveM",
+      "company": "Rockstar Games",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active game session.",
+      "reason_tr": "Aktif oyun oturumu."
+    },
+    {
+      "id": "game_marvel_rivals",
+      "process_names": [
+        "marvel-win64-shipping.exe"
+      ],
+      "display_name": "Marvel Rivals",
+      "company": "NetEase Games",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active competitive hero shooter.",
+      "reason_tr": "Aktif rekabetçi çevrimiçi nişancı oyunu."
+    },
+    {
+      "id": "game_dbd",
+      "process_names": [
+        "deadbydaylight-win64-shipping.exe"
+      ],
+      "display_name": "Dead by Daylight",
+      "company": "Behaviour Interactive",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active multiplayer game.",
+      "reason_tr": "Aktif çok oyunculu oyun."
+    },
+    {
+      "id": "game_genshin",
+      "process_names": [
+        "genshinimpact.exe"
+      ],
+      "display_name": "Genshin Impact",
+      "company": "HoYoverse",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active online action RPG.",
+      "reason_tr": "Aktif çevrimiçi rol yapma oyunu."
+    },
+    {
+      "id": "game_roblox",
+      "process_names": [
+        "robloxplayerbeta.exe"
+      ],
+      "display_name": "Roblox",
+      "company": "Roblox Corporation",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active online gaming platform.",
+      "reason_tr": "Aktif çevrimiçi oyun istemcisi."
+    },
+    {
+      "id": "game_cod",
+      "process_names": [
+        "cod.exe",
+        "modernwarfare.exe"
+      ],
+      "display_name": "Call of Duty",
+      "company": "Activision",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active competitive multiplayer shooter.",
+      "reason_tr": "Aktif rekabetçi çok oyunculu oyun."
+    },
+    {
+      "id": "game_wow",
+      "process_names": [
+        "wow.exe",
+        "wowclassic.exe"
+      ],
+      "display_name": "World of Warcraft",
+      "company": "Blizzard Entertainment",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active online MMORPG.",
+      "reason_tr": "Aktif çevrimiçi MMORPG oyunu."
+    },
+    {
+      "id": "game_minecraft",
+      "process_names": [
+        "minecraft.windows.exe"
+      ],
+      "display_name": "Minecraft",
+      "company": "Mojang / Microsoft",
+      "app_type": "game",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Active game session.",
+      "reason_tr": "Aktif oyun oturumu."
+    },
+    {
+      "id": "os_win_core",
+      "process_names": [
+        "system",
+        "system idle process",
+        "registry",
+        "memory compression",
+        "smss.exe",
+        "csrss.exe",
+        "wininit.exe",
+        "services.exe",
+        "lsass.exe",
+        "winlogon.exe",
+        "svchost.exe",
+        "dwm.exe",
+        "explorer.exe",
+        "sihost.exe",
+        "audiodg.exe",
+        "ctfmon.exe",
+        "fontdrvhost.exe",
+        "spoolsv.exe",
+        "taskhostw.exe",
+        "runtimebroker.exe"
+      ],
+      "display_name": "Windows Core System",
+      "company": "Microsoft Corporation",
+      "app_type": "system",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Critical Windows OS processes; closing causes instability or BSOD.",
+      "reason_tr": "Kritik Windows çekirdek süreçleri; kapatılması çökme veya mavi ekrana yol açar."
+    },
+    {
+      "id": "os_win_security",
+      "process_names": [
+        "msmpeng.exe",
+        "mpdefendercoreservice.exe",
+        "securityhealthservice.exe",
+        "securityhealthsystray.exe",
+        "avp.exe",
+        "avpui.exe",
+        "avastsvc.exe",
+        "mbamservice.exe",
+        "ekrn.exe",
+        "vsserv.exe"
+      ],
+      "display_name": "Security & Antivirus",
+      "company": "Microsoft / AV Vendors",
+      "app_type": "security",
+      "classification": "untouchable",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Real-time antivirus and endpoint protection; must stay running.",
+      "reason_tr": "Gerçek zamanlı antivirüs ve güvenlik koruması; sürekli açık kalmalı."
+    },
+    {
+      "id": "os_linux_core",
+      "process_names": [
+        "systemd",
+        "init",
+        "kthreadd",
+        "dbus-daemon",
+        "networkmanager",
+        "wpa_supplicant",
+        "systemd-journald",
+        "systemd-udevd",
+        "systemd-logind",
+        "systemd-resolved",
+        "sshd",
+        "polkitd",
+        "udisksd",
+        "upowerd"
+      ],
+      "display_name": "Linux Core Daemons",
+      "company": "Linux / freedesktop",
+      "app_type": "system",
+      "classification": "untouchable",
+      "platforms": [
+        "linux"
+      ],
+      "reason": "Essential Linux init, IPC, networking, and privilege daemons.",
+      "reason_tr": "Temel Linux sistem, ağ, oturum ve güvenlik servisleri."
+    },
+    {
+      "id": "os_linux_desktop",
+      "process_names": [
+        "pipewire",
+        "wireplumber",
+        "pulseaudio",
+        "xorg",
+        "xwayland",
+        "wayland",
+        "gnome-shell",
+        "plasmashell",
+        "kwin_wayland",
+        "kwin_x11",
+        "gdm",
+        "gdm3",
+        "sddm",
+        "lightdm",
+        "gnome-keyring-daemon",
+        "kwalletd5",
+        "kwalletd6"
+      ],
+      "display_name": "Linux Desktop & Audio",
+      "company": "GNOME / KDE / PipeWire",
+      "app_type": "system",
+      "classification": "untouchable",
+      "platforms": [
+        "linux"
+      ],
+      "reason": "Active display server, window manager, keyring, and audio stack.",
+      "reason_tr": "Masaüstü pencere yöneticisi, görüntü sunucusu, anahtarlık ve ses altyapısı."
+    },
+    {
+      "id": "app_chrome",
+      "process_names": [
+        "chrome.exe",
+        "chrome",
+        "google-chrome"
+      ],
+      "display_name": "Google Chrome",
+      "company": "Google LLC",
+      "app_type": "browser",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Primary web browser; may hold unsaved tabs and active sessions.",
+      "reason_tr": "Ana web tarayıcısı; açık sekmeler ve kaydedilmemiş oturumlar içerebilir."
+    },
+    {
+      "id": "app_firefox",
+      "process_names": [
+        "firefox.exe",
+        "firefox",
+        "firefox-bin"
+      ],
+      "display_name": "Mozilla Firefox",
+      "company": "Mozilla",
+      "app_type": "browser",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Primary web browser; preserve active tabs.",
+      "reason_tr": "Ana web tarayıcısı; aktif sekmeleri koruyun."
+    },
+    {
+      "id": "app_edge",
+      "process_names": [
+        "msedge.exe",
+        "microsoft-edge"
+      ],
+      "display_name": "Microsoft Edge",
+      "company": "Microsoft Corporation",
+      "app_type": "browser",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Web browser and WebView2 runtime host.",
+      "reason_tr": "Web tarayıcısı ve WebView2 çalışma ortamı."
+    },
+    {
+      "id": "app_brave",
+      "process_names": [
+        "brave.exe",
+        "brave-browser"
+      ],
+      "display_name": "Brave Browser",
+      "company": "Brave Software",
+      "app_type": "browser",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Primary privacy-focused web browser.",
+      "reason_tr": "Gizlilik odaklı ana web tarayıcısı."
+    },
+    {
+      "id": "app_opera",
+      "process_names": [
+        "opera.exe",
+        "opera"
+      ],
+      "display_name": "Opera Browser",
+      "company": "Opera Software",
+      "app_type": "browser",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Active web browser.",
+      "reason_tr": "Aktif web tarayıcısı."
+    },
+    {
+      "id": "app_vivaldi",
+      "process_names": [
+        "vivaldi.exe",
+        "vivaldi-bin"
+      ],
+      "display_name": "Vivaldi",
+      "company": "Vivaldi Technologies",
+      "app_type": "browser",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Active web browser.",
+      "reason_tr": "Aktif web tarayıcısı."
+    },
+    {
+      "id": "dev_vscode",
+      "process_names": [
+        "code.exe",
+        "code"
+      ],
+      "display_name": "Visual Studio Code",
+      "company": "Microsoft Corporation",
+      "app_type": "developer_tool",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Code editor; may contain unsaved source files.",
+      "reason_tr": "Kod düzenleyici; kaydedilmemiş kaynak dosyalar içerebilir."
+    },
+    {
+      "id": "dev_vs",
+      "process_names": [
+        "devenv.exe"
+      ],
+      "display_name": "Visual Studio",
+      "company": "Microsoft Corporation",
+      "app_type": "developer_tool",
+      "classification": "essential",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Primary IDE; closing loses active debug session or unsaved edits.",
+      "reason_tr": "Geliştirme ortamı (IDE); hata ayıklama oturumu ve açık dosyaları içerir."
+    },
+    {
+      "id": "dev_jetbrains",
+      "process_names": [
+        "pycharm64.exe",
+        "idea64.exe",
+        "webstorm64.exe",
+        "clion64.exe",
+        "rider64.exe",
+        "goland64.exe"
+      ],
+      "display_name": "JetBrains IDEs",
+      "company": "JetBrains",
+      "app_type": "developer_tool",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Active developer IDE.",
+      "reason_tr": "Aktif yazılım geliştirme ortamı (IDE)."
+    },
+    {
+      "id": "dev_cursor",
+      "process_names": [
+        "cursor.exe",
+        "cursor"
+      ],
+      "display_name": "Cursor IDE",
+      "company": "Anysphere",
+      "app_type": "developer_tool",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "AI code editor with active workspace.",
+      "reason_tr": "Aktif çalışma alanına sahip kod düzenleyici."
+    },
+    {
+      "id": "dev_docker",
+      "process_names": [
+        "docker desktop.exe",
+        "com.docker.backend.exe",
+        "dockerd",
+        "containerd"
+      ],
+      "display_name": "Docker",
+      "company": "Docker Inc.",
+      "app_type": "developer_tool",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Container runtime powering local dev services.",
+      "reason_tr": "Yerel geliştirme servislerini çalıştıran konteyner altyapısı."
+    },
+    {
+      "id": "dev_terminals",
+      "process_names": [
+        "windowsterminal.exe",
+        "pwsh.exe",
+        "powershell.exe",
+        "cmd.exe",
+        "alacritty",
+        "kitty",
+        "konsole",
+        "gnome-terminal-server"
+      ],
+      "display_name": "Terminal / Shell",
+      "company": "OS / Open Source",
+      "app_type": "developer_tool",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Active terminal shell; may be running builds or scripts.",
+      "reason_tr": "Aktif terminal penceresi; derleme veya komut çalıştırıyor olabilir."
+    },
+    {
+      "id": "dev_virtualization",
+      "process_names": [
+        "vmmem",
+        "vmmemwsl",
+        "virtualboxvm.exe",
+        "vmware-vmx.exe",
+        "qemu-system-x86_64"
+      ],
+      "display_name": "WSL / Virtual Machines",
+      "company": "Microsoft / VMware / Oracle",
+      "app_type": "developer_tool",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Active virtual machine or WSL2 kernel; force-killing corrupts guest state.",
+      "reason_tr": "Aktif sanal makine veya WSL2 çekirdeği; kapatılırsa veri kaybı riski vardır."
+    },
+    {
+      "id": "dev_runtimes",
+      "process_names": [
+        "node.exe",
+        "node",
+        "python.exe",
+        "python3",
+        "postgres.exe",
+        "postgres",
+        "mysqld.exe",
+        "mysqld",
+        "mongod.exe",
+        "mongod",
+        "redis-server"
+      ],
+      "display_name": "Dev Runtimes & Databases",
+      "company": "Open Source",
+      "app_type": "developer_tool",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Active language runtime or local database server.",
+      "reason_tr": "Aktif programlama çalışma ortamı veya yerel veritabanı sunucusu."
+    },
+    {
+      "id": "comm_discord",
+      "process_names": [
+        "discord.exe",
+        "discord"
+      ],
+      "display_name": "Discord",
+      "company": "Discord Inc.",
+      "app_type": "communication",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Voice and team chat app often kept active while gaming or working.",
+      "reason_tr": "Oyun ve çalışma sırasında aktif kullanılan sesli/yazılı iletişim uygulaması."
+    },
+    {
+      "id": "comm_zoom",
+      "process_names": [
+        "zoom.exe",
+        "zoom"
+      ],
+      "display_name": "Zoom",
+      "company": "Zoom Video Communications",
+      "app_type": "communication",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Video conferencing app; may have an active call.",
+      "reason_tr": "Görüntülü toplantı uygulaması; aktif görüşme olabilir."
+    },
+    {
+      "id": "comm_teams",
+      "process_names": [
+        "ms-teams.exe",
+        "teams.exe",
+        "teams"
+      ],
+      "display_name": "Microsoft Teams",
+      "company": "Microsoft Corporation",
+      "app_type": "communication",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Workplace messaging and meeting client.",
+      "reason_tr": "Kurumsal mesajlaşma ve toplantı uygulaması."
+    },
+    {
+      "id": "comm_slack",
+      "process_names": [
+        "slack.exe",
+        "slack"
+      ],
+      "display_name": "Slack",
+      "company": "Salesforce",
+      "app_type": "communication",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Team communication client.",
+      "reason_tr": "Ekip iletişim ve bildirim uygulaması."
+    },
+    {
+      "id": "comm_telegram",
+      "process_names": [
+        "telegram.exe",
+        "telegram-desktop"
+      ],
+      "display_name": "Telegram",
+      "company": "Telegram FZ-LLC",
+      "app_type": "communication",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Messaging application.",
+      "reason_tr": "Anlık mesajlaşma uygulaması."
+    },
+    {
+      "id": "comm_whatsapp",
+      "process_names": [
+        "whatsapp.exe",
+        "whatsapp.root.exe"
+      ],
+      "display_name": "WhatsApp Desktop",
+      "company": "Meta",
+      "app_type": "communication",
+      "classification": "essential",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Desktop messaging application.",
+      "reason_tr": "Masaüstü mesajlaşma uygulaması."
+    },
+    {
+      "id": "prod_office",
+      "process_names": [
+        "winword.exe",
+        "excel.exe",
+        "powerpnt.exe",
+        "outlook.exe",
+        "olk.exe",
+        "onenote.exe",
+        "soffice.bin"
+      ],
+      "display_name": "Office & LibreOffice",
+      "company": "Microsoft / TDF",
+      "app_type": "productivity",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Office document editor; may hold unsaved work.",
+      "reason_tr": "Ofis belge uygulaması; kaydedilmemiş çalışmalar içerebilir."
+    },
+    {
+      "id": "prod_notes",
+      "process_names": [
+        "notion.exe",
+        "obsidian.exe",
+        "obsidian"
+      ],
+      "display_name": "Notion / Obsidian",
+      "company": "Notion / Dynalist",
+      "app_type": "productivity",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Active knowledge base and note-taking app.",
+      "reason_tr": "Aktif not alma ve bilgi yönetimi uygulaması."
+    },
+    {
+      "id": "prod_passmgr",
+      "process_names": [
+        "bitwarden.exe",
+        "1password.exe",
+        "keepassxc.exe",
+        "keepassxc"
+      ],
+      "display_name": "Password Managers",
+      "company": "Bitwarden / 1Password / KeePassXC",
+      "app_type": "security",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Active password vault used for browser autofill.",
+      "reason_tr": "Tarayıcı otomatik doldurma için kullanılan parola yöneticisi."
+    },
+    {
+      "id": "media_creative",
+      "process_names": [
+        "spotify.exe",
+        "spotify",
+        "vlc.exe",
+        "vlc",
+        "obs64.exe",
+        "obs",
+        "photoshop.exe",
+        "premiere pro.exe",
+        "blender.exe",
+        "blender",
+        "gimp"
+      ],
+      "display_name": "Media & Creative Apps",
+      "company": "Various",
+      "app_type": "media",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "User-facing media, streaming, or creative app.",
+      "reason_tr": "Aktif medya, yayın veya içerik üretim uygulaması."
+    },
+    {
+      "id": "hw_nvidia_core",
+      "process_names": [
+        "nvdisplay.container.exe",
+        "nvcontainer.exe",
+        "nvidia overlay.exe"
+      ],
+      "display_name": "NVIDIA Driver & Control",
+      "company": "NVIDIA Corporation",
+      "app_type": "driver_control",
+      "classification": "essential",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "GPU driver display service and overlay control.",
+      "reason_tr": "Ekran kartı sürücü hizmeti ve kontrol arayüzü."
+    },
+    {
+      "id": "hw_amd_core",
+      "process_names": [
+        "radeonsoftware.exe",
+        "amdrsserv.exe"
+      ],
+      "display_name": "AMD Software: Adrenalin",
+      "company": "AMD",
+      "app_type": "driver_control",
+      "classification": "essential",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "GPU driver settings and performance service.",
+      "reason_tr": "AMD ekran kartı sürücü ve performans kontrol yazılımı."
+    },
+    {
+      "id": "hw_audio_ctrl",
+      "process_names": [
+        "rtkauduservice64.exe",
+        "ravcpl64.exe"
+      ],
+      "display_name": "Realtek Audio Service",
+      "company": "Realtek Semiconductor",
+      "app_type": "driver_control",
+      "classification": "essential",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Audio enhancement and jack detection driver service.",
+      "reason_tr": "Ses sürücüsü ve kulaklık/mikrofon algılama hizmeti."
+    },
+    {
+      "id": "hw_peripherals",
+      "process_names": [
+        "lghub.exe",
+        "lghub_agent.exe",
+        "logioptionsplus_agent.exe",
+        "icue.exe",
+        "signalrgb.exe"
+      ],
+      "display_name": "Peripheral Control Suites",
+      "company": "Logitech / Corsair / WhirlwindFX",
+      "app_type": "driver_control",
+      "classification": "essential",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Controls mouse DPI, macros, fan curves, and RGB lighting.",
+      "reason_tr": "Fare DPI, makro, fan profili ve RGB aydınlatma kontrol yazılımı."
+    },
+    {
+      "id": "net_vpn",
+      "process_names": [
+        "wireguard.exe",
+        "openvpn-gui.exe",
+        "nordvpn-service.exe",
+        "tailscaled.exe",
+        "tailscaled",
+        "cloudflare-warp.exe"
+      ],
+      "display_name": "VPN & Mesh Network",
+      "company": "Various",
+      "app_type": "network",
+      "classification": "essential",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Active VPN tunnel; terminating drops network connectivity.",
+      "reason_tr": "Aktif VPN bağlantısı; kapatılması ağ bağlantısını kesebilir."
+    },
+    {
+      "id": "upd_google",
+      "process_names": [
+        "googleupdate.exe",
+        "googlecrashhandler.exe",
+        "googlecrashhandler64.exe"
+      ],
+      "display_name": "Google Updater / Crash Handler",
+      "company": "Google LLC",
+      "app_type": "updater",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Background update/crash helper safe to close while Chrome is idle.",
+      "reason_tr": "Arka planda çalışan güncelleme ve hata raporu yardımcısı; güvenle kapatılabilir."
+    },
+    {
+      "id": "upd_edge",
+      "process_names": [
+        "microsoftedgeupdate.exe"
+      ],
+      "display_name": "Microsoft Edge Update",
+      "company": "Microsoft Corporation",
+      "app_type": "updater",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Background browser updater; safe to terminate temporarily.",
+      "reason_tr": "Arka plan tarayıcı güncelleyicisi; geçici olarak kapatılması güvenlidir."
+    },
+    {
+      "id": "upd_adobe",
+      "process_names": [
+        "adobeupdateservice.exe",
+        "armsvc.exe",
+        "adobeipcbroker.exe",
+        "ccxprocess.exe",
+        "cclibrary.exe",
+        "adobedesktopservice.exe",
+        "acrotray.exe",
+        "adobecollabsync.exe"
+      ],
+      "display_name": "Adobe Background & Updaters",
+      "company": "Adobe Inc.",
+      "app_type": "updater",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Idle Creative Cloud / Acrobat updaters and sync helpers consuming RAM.",
+      "reason_tr": "Boşta RAM tüketen Adobe güncelleme ve eşitleme yardımcıları."
+    },
+    {
+      "id": "upd_java",
+      "process_names": [
+        "jusched.exe",
+        "jucheck.exe"
+      ],
+      "display_name": "Java Update Scheduler",
+      "company": "Oracle Corporation",
+      "app_type": "updater",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Periodic Java updater running unnecessarily in background.",
+      "reason_tr": "Arka planda gereksiz çalışan Java güncelleme denetleyicisi."
+    },
+    {
+      "id": "upd_other_browsers",
+      "process_names": [
+        "braveupdate.exe",
+        "opera_autoupdate.exe",
+        "maintenanceservice.exe"
+      ],
+      "display_name": "Browser Updaters",
+      "company": "Brave / Opera / Mozilla",
+      "app_type": "updater",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Background browser auto-updaters safe to stop.",
+      "reason_tr": "Arka planda otomatik güncelleme arayan tarayıcı servisleri."
+    },
+    {
+      "id": "upd_apple_icloud",
+      "process_names": [
+        "applesoftwareupdate.exe",
+        "ituneshelper.exe",
+        "apsdaemon.exe",
+        "icloudservices.exe",
+        "icloudckks.exe",
+        "icloudphotostreams.exe"
+      ],
+      "display_name": "Apple / iCloud Background Helpers",
+      "company": "Apple Inc.",
+      "app_type": "updater",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Idle Apple update, push, and iCloud helper daemons.",
+      "reason_tr": "Boşta çalışan Apple güncelleme ve iCloud arka plan yardımcıları."
+    },
+    {
+      "id": "tel_windows",
+      "process_names": [
+        "compattelrunner.exe",
+        "wermgr.exe",
+        "werfault.exe"
+      ],
+      "display_name": "Windows Telemetry & WER",
+      "company": "Microsoft Corporation",
+      "app_type": "telemetry",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Compatibility telemetry and error reporting spikes CPU/RAM; safe to end.",
+      "reason_tr": "Windows uyumluluk telemetrisi ve hata raporlama; kapatmak güvenlidir."
+    },
+    {
+      "id": "tel_office",
+      "process_names": [
+        "msoia.exe",
+        "sdxhelper.exe"
+      ],
+      "display_name": "Office Telemetry & Helper",
+      "company": "Microsoft Corporation",
+      "app_type": "telemetry",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Background Office telemetry and feature download helper.",
+      "reason_tr": "Arka plan Office telemetri ve özellik indirme yardımcısı."
+    },
+    {
+      "id": "bloat_win_widgets",
+      "process_names": [
+        "widgets.exe",
+        "widgetservice.exe",
+        "phoneexperiencehost.exe"
+      ],
+      "display_name": "Windows Widgets & Phone Link",
+      "company": "Microsoft Corporation",
+      "app_type": "bloatware",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Optional desktop widgets and Phone Link idle background hosts.",
+      "reason_tr": "İsteğe bağlı masaüstü araçları ve Telefon Bağlantısı arka plan süreçleri."
+    },
+    {
+      "id": "bloat_dell",
+      "process_names": [
+        "supportassistagent.exe",
+        "dell.techhub.exe",
+        "ddvdatacollector.exe"
+      ],
+      "display_name": "Dell SupportAssist / Telemetry",
+      "company": "Dell Technologies",
+      "app_type": "bloatware",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "OEM telemetry and diagnostic bloat consuming significant idle RAM.",
+      "reason_tr": "Boşta yüksek RAM tüketen Dell OEM telemetri ve tanılama servisleri."
+    },
+    {
+      "id": "bloat_hp",
+      "process_names": [
+        "hpapphelpercap.exe",
+        "hptouchpointanalyticsclient.exe",
+        "hpcommrecovery.exe"
+      ],
+      "display_name": "HP Analytics & Helper",
+      "company": "HP Inc.",
+      "app_type": "bloatware",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "OEM analytics and telemetry service safe to close.",
+      "reason_tr": "HP OEM analiz ve telemetri servisleri; kapatmak güvenlidir."
+    },
+    {
+      "id": "bloat_asus",
+      "process_names": [
+        "asus_framework.exe",
+        "armourycrate.usersessionhelper.exe",
+        "asusupdatecheck.exe"
+      ],
+      "display_name": "ASUS Armoury Crate Helpers",
+      "company": "ASUSTeK Computer",
+      "app_type": "bloatware",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Heavy OEM background utilities and update checkers.",
+      "reason_tr": "Ağır çalışan ASUS arka plan yardımcıları ve güncelleme denetleyicileri."
+    },
+    {
+      "id": "bloat_lenovo",
+      "process_names": [
+        "lenovovantageservice.exe",
+        "imcontroller.exe"
+      ],
+      "display_name": "Lenovo Vantage Helpers",
+      "company": "Lenovo",
+      "app_type": "bloatware",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Background OEM management and telemetry helpers.",
+      "reason_tr": "Arka planda çalışan Lenovo OEM yönetim ve telemetri yardımcıları."
+    },
+    {
+      "id": "bloat_msi",
+      "process_names": [
+        "msi.centralserver.exe",
+        "msicompanion.exe"
+      ],
+      "display_name": "MSI Center Helpers",
+      "company": "MSI",
+      "app_type": "bloatware",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "OEM companion background processes safe to close when idle.",
+      "reason_tr": "Boşta gereksiz kaynak tüketen MSI Center yardımcı süreçleri."
+    },
+    {
+      "id": "bloat_intel_dsa",
+      "process_names": [
+        "dsaservice.exe",
+        "dsatray.exe",
+        "dsaupdateservice.exe"
+      ],
+      "display_name": "Intel Driver & Support Assistant",
+      "company": "Intel Corporation",
+      "app_type": "updater",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Background driver update assistant safe to close.",
+      "reason_tr": "Arka planda sürücü güncellemesi arayan Intel yardımcısı."
+    },
+    {
+      "id": "launcher_steam",
+      "process_names": [
+        "steamwebhelper.exe",
+        "steam.exe",
+        "steamservice.exe"
+      ],
+      "display_name": "Steam Launcher & WebHelper",
+      "company": "Valve Corporation",
+      "app_type": "game_launcher",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Heavy Chromium-based store UI left running in background when no game is active.",
+      "reason_tr": "Oyun kapalıyken arka planda yüksek RAM tüketen Steam başlatıcı ve web yardımcısı."
+    },
+    {
+      "id": "launcher_epic",
+      "process_names": [
+        "epicgameslauncher.exe",
+        "epicwebhelper.exe"
+      ],
+      "display_name": "Epic Games Launcher",
+      "company": "Epic Games",
+      "app_type": "game_launcher",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Game store launcher and web helper consuming memory when idle.",
+      "reason_tr": "Oyun kapalıyken boşta bellek tüketen Epic Games başlatıcısı."
+    },
+    {
+      "id": "launcher_riot",
+      "process_names": [
+        "riotclientservices.exe",
+        "riotclientux.exe",
+        "riotclientuxrender.exe",
+        "riotclientcrashhandler.exe"
+      ],
+      "display_name": "Riot Client (Idle)",
+      "company": "Riot Games",
+      "app_type": "game_launcher",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Riot launcher UI (separate from Vanguard/game); safe to close when not playing.",
+      "reason_tr": "Riot başlatıcı arayüzü (Vanguard ve oyundan bağımsız); oyun dışındayken kapatılabilir."
+    },
+    {
+      "id": "launcher_battlenet",
+      "process_names": [
+        "battle.net.exe",
+        "agent.exe"
+      ],
+      "display_name": "Battle.net Launcher",
+      "company": "Blizzard Entertainment",
+      "app_type": "game_launcher",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Blizzard launcher and update agent when idle.",
+      "reason_tr": "Boşta çalışan Battle.net başlatıcısı ve güncelleme aracısı."
+    },
+    {
+      "id": "launcher_ea",
+      "process_names": [
+        "eabackgroundservice.exe",
+        "eadesktop.exe",
+        "eacefsubprocess.exe"
+      ],
+      "display_name": "EA Desktop Launcher",
+      "company": "Electronic Arts",
+      "app_type": "game_launcher",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "EA store launcher and CEF web helper left running in background.",
+      "reason_tr": "Arka planda kalan EA Desktop başlatıcısı ve web süreçleri."
+    },
+    {
+      "id": "launcher_ubisoft",
+      "process_names": [
+        "upc.exe",
+        "ubisoftgamelauncher.exe",
+        "ubisoftgamelauncher64.exe"
+      ],
+      "display_name": "Ubisoft Connect",
+      "company": "Ubisoft",
+      "app_type": "game_launcher",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Idle Ubisoft game launcher.",
+      "reason_tr": "Oyun kapalıyken arka planda kalan Ubisoft Connect istemcisi."
+    },
+    {
+      "id": "launcher_gog",
+      "process_names": [
+        "galaxyclient.exe",
+        "galaxyclient helper.exe"
+      ],
+      "display_name": "GOG Galaxy",
+      "company": "GOG sp. z o.o.",
+      "app_type": "game_launcher",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Idle GOG Galaxy store client.",
+      "reason_tr": "Boşta çalışan GOG Galaxy oyun istemcisi."
+    },
+    {
+      "id": "launcher_xbox",
+      "process_names": [
+        "xboxpcapp.exe",
+        "xboxpcappft.exe"
+      ],
+      "display_name": "Xbox App (Idle)",
+      "company": "Microsoft Corporation",
+      "app_type": "game_launcher",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Xbox storefront app running idle in background.",
+      "reason_tr": "Arka planda boşta duran Xbox mağaza uygulaması."
+    },
+    {
+      "id": "sync_onedrive",
+      "process_names": [
+        "onedrive.exe",
+        "onedrivestandaloneupdater.exe"
+      ],
+      "display_name": "Microsoft OneDrive",
+      "company": "Microsoft Corporation",
+      "app_type": "cloud_sync",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Background cloud sync client; can be closed to free RAM if unused.",
+      "reason_tr": "Arka plan bulut eşitleme istemcisi; kullanılmıyorsa RAM açmak için kapatılabilir."
+    },
+    {
+      "id": "sync_dropbox",
+      "process_names": [
+        "dropboxupdate.exe",
+        "dbxsvc.exe"
+      ],
+      "display_name": "Dropbox Updater / Helper",
+      "company": "Dropbox Inc.",
+      "app_type": "updater",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Background Dropbox update and helper services.",
+      "reason_tr": "Arka plan Dropbox güncelleme ve yardımcı servisleri."
+    },
+    {
+      "id": "sync_megasync",
+      "process_names": [
+        "megasync.exe"
+      ],
+      "display_name": "MEGAsync",
+      "company": "Mega Limited",
+      "app_type": "cloud_sync",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows",
+        "linux"
+      ],
+      "reason": "Background cloud sync client.",
+      "reason_tr": "Arka plan bulut eşitleme istemcisi."
+    },
+    {
+      "id": "sync_gdrive",
+      "process_names": [
+        "googledrivefs.exe"
+      ],
+      "display_name": "Google Drive",
+      "company": "Google LLC",
+      "app_type": "cloud_sync",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Background Drive sync helper.",
+      "reason_tr": "Arka plan Google Drive eşitleme yardımcısı."
+    },
+    {
+      "id": "misc_spotify_helper",
+      "process_names": [
+        "spotifyhelper.exe"
+      ],
+      "display_name": "Spotify Web Helper",
+      "company": "Spotify AB",
+      "app_type": "helper",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Optional background helper for Spotify web launch.",
+      "reason_tr": "İsteğe bağlı Spotify arka plan yardımcısı."
+    },
+    {
+      "id": "misc_cortana_skype",
+      "process_names": [
+        "cortana.exe",
+        "skype.exe",
+        "skypebackgroundhost.exe"
+      ],
+      "display_name": "Cortana / Skype Idle",
+      "company": "Microsoft Corporation",
+      "app_type": "bloatware",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Legacy assistant and idle Skype background host.",
+      "reason_tr": "Eski asistan ve boşta duran Skype arka plan süreçleri."
+    },
+    {
+      "id": "misc_nvidia_webhelper",
+      "process_names": [
+        "nvidia web helper.exe"
+      ],
+      "display_name": "NVIDIA Web Helper",
+      "company": "NVIDIA Corporation",
+      "app_type": "helper",
+      "classification": "unnecessary",
+      "platforms": [
+        "windows"
+      ],
+      "reason": "Optional local web helper for GeForce Experience; safe to close.",
+      "reason_tr": "GeForce Experience yerel web yardımcısı; kapatılması güvenlidir."
+    },
+    {
+      "id": "linux_indexers",
+      "process_names": [
+        "tracker-miner-fs-3",
+        "tracker-extract-3",
+        "baloo_file",
+        "baloo_file_extractor"
+      ],
+      "display_name": "Desktop File Indexers",
+      "company": "GNOME / KDE",
+      "app_type": "indexer",
+      "classification": "unnecessary",
+      "platforms": [
+        "linux"
+      ],
+      "reason": "Background desktop search indexers that can spike RAM and disk I/O.",
+      "reason_tr": "RAM ve disk yükü oluşturabilen arka plan masaüstü dosya dizinleyicileri."
+    },
+    {
+      "id": "linux_notifiers",
+      "process_names": [
+        "packagekitd",
+        "update-notifier",
+        "snapd-desktop-integration"
+      ],
+      "display_name": "Linux Update Notifiers",
+      "company": "Linux / Canonical",
+      "app_type": "updater",
+      "classification": "unnecessary",
+      "platforms": [
+        "linux"
+      ],
+      "reason": "Idle package update notification daemons safe to pause.",
+      "reason_tr": "Boşta duran paket güncelleme bildirim servisleri."
+    }
+  ]
+}
